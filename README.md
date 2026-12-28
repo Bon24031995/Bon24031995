@@ -18,8 +18,8 @@ Currently building [**Auroskkil**](https://www.auroskkil.com/)  a career and job
 
 ### Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,nodejs,html,css,bootstrap,supabase,postgres,firebase,git,github,vercel,vscode&perline=8](https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,nodejs,html,css,bootstrap,supabase,postgres,firebase,git,github,vercel,vscode\&perline=8)" />
+\<p align="left">
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,react,nextjs,nodejs,html,css,bootstrap,supabase,postgres,firebase,git,github,vercel,vscode&perline=8" />
 \</p>
 
 ### Selected Projects
@@ -42,9 +42,17 @@ A Next.js project exploring email validation, search, data fetching and API inte
 
 ### GitHub Activity
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Bon24031995&show_icons=true&hide_border=true&rank_icon=github&theme=default](https://github-readme-stats.vercel.app/api?username=Bon24031995\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=default)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Bon24031995&layout=compact&hide_border=true&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=Bon24031995\&layout=compact\&hide_border=true\&theme=default)" /> \</p>
+<h3>GitHub Statistics</h3>
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Bon24031995&bg_color=ffffff&color=444444&line=16a34a&point=16a34a&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Bon24031995\&bg_color=ffffff\&color=444444\&line=16a34a\&point=16a34a\&area=true\&hide_border=true)" /> \</p>
+\<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bon24031995&show_icons=true&hide_border=true&rank_icon=github&theme=default" />
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bon24031995&layout=compact&hide_border=true&theme=default" />
+\</p>
+
+\<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bon24031995&bg_color=ffffff&color=444444&line=16a34a&point=16a34a&area=true&hide_border=true" />
+\</p>
 
 ---
 
