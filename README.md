@@ -4,7 +4,7 @@
 
 I build software products, solve practical problems through technology, and turn ideas into scalable applications.
 
-Currently building [**Auroskkil**](https://www.auroskkil.com/) — a career and job discovery platform designed to help students and professionals find opportunities, build better resumes, and prepare for interviews.
+Currently building [**Auroskkil**](https://www.auroskkil.com/)  a career and job discovery platform designed to help students and professionals find opportunities, build better resumes, and prepare for interviews.
 
 ---
 
