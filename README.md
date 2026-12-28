@@ -44,7 +44,15 @@ A Next.js project exploring email validation, search, data fetching and API inte
 
 <h3>GitHub Statistics</h3>
 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bon24031995&show_icons=true&hide_border=true&rank_icon=github&theme=default" />
 
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bon24031995&layout=compact&hide_border=true&theme=default" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bon24031995&bg_color=ffffff&color=444444&line=16a34a&point=16a34a&area=true&hide_border=true" />
+</p>
 
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bon24031995&bg_color=ffffff&color=444444&line=16a34a&point=16a34a&area=true&hide_border=true" />
 
